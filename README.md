@@ -1,4 +1,4 @@
-# Workout-Tracker-Tugas-Kelompok-RPL
+# Workout-Tracker
 
 Aplikasi pencatatan kebugaran (*Progressive Web App*) yang dirancang untuk membebaskan beban kognitif pengguna melalui pencatatan instan dan manajemen waktu istirahat otomatis yang dinamis.
 
